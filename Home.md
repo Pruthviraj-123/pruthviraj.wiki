@@ -1,5 +1,2 @@
 ###  Welcome to the Exploration Lab
-
-|sno|name|mobile no.|
-|---|----|----------|
-|1|ABC|84848542|
+<img src="https://github.com/Pruthviraj-123/pruthviraj/blob/main/IMG_20201115_162008.jpg">
