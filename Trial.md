@@ -1,4 +1,5 @@
 |N|E| W | H | T | Z | B | F | G |
+|--|--|-|-|-|-|-|-|-|
 |A|Q| K | J | R | S | T | C | P |
 |M|M| E | M | B | E | R | S | L |
 |X|B| A | W | F | I | Q | U | O |
